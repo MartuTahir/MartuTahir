@@ -5,7 +5,7 @@
 
 ```js
 const martu = {
-  technologies: ['web', 'desktop']
+  technologies: ['web', 'desktop'],
   code: [ JS, TS, HTML, CSS, C#, Java ],
   databases: [ 'SQL Server', 'MongoDB', 'Redis' ],
   tools: [ 'ReactJS', 'Angular', 'BS', 'Tailwind', 'Git', '.NET Core' ]
