@@ -6,8 +6,9 @@
 ```js
 const martu = {
   technologies: ['web', 'desktop']
-  code: [ JS, HTML, CSS, C#, T-SQL ],
-  tools: [ 'ReactJS', 'BS', 'MUI', 'Git', '.NET Framework' ]
+  code: [ JS, TS, HTML, CSS, C#, Java ],
+  databases: [ 'SQL Server', 'MongoDB', 'Redis' ],
+  tools: [ 'ReactJS', 'Angular', 'BS', 'Tailwind', 'Git', '.NET Core' ]
 }
 ```
 #### 🌍 **Puedes encontrarme en:**
