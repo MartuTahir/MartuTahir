@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Martina Tahir · Desarrolladora fullstack junior">
+  <defs>
+    <radialGradient id="glow" cx="12%" cy="108%" r="75%">
+      <stop offset="0" stop-color="#ff4d2e" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#8a2412" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0b0b0d" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#2c2c31" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="#0b0b0d"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <!-- bandejas de revelado -->
+  <g transform="translate(790 70)" fill="none" stroke="#ff4d2e" stroke-width="2" opacity="0.9">
+    <path d="M0 60 L120 0 L330 0 L330 110 L210 170 L0 170 Z" fill="#1a0f0c" fill-opacity="0.7"/>
+    <path d="M24 70 L128 20 L306 20 L306 98 L202 148 L24 148 Z" stroke="#ff4d2e" stroke-opacity="0.45"/>
+    <path d="M24 70 L24 148 M128 20 L128 98 M306 20 L306 98" stroke-opacity="0.25"/>
+    <rect x="60" y="64" width="58" height="46" fill="#ff4d2e" fill-opacity="0.18" stroke="none"/>
+    <rect x="124" y="64" width="58" height="46" fill="#ff4d2e" fill-opacity="0.32" stroke="none"/>
+    <rect x="188" y="64" width="58" height="46" fill="#ff4d2e" fill-opacity="0.5" stroke="none"/>
+  </g>
+
+  <!-- marca -->
+  <text x="48" y="52" font-family="'Chivo Mono','JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="16" fill="#f5f5f4" letter-spacing="1">&lt;Portfolio/&gt;</text>
+  <text x="48" y="96" font-family="'Chivo Mono','JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#a1a1a8" letter-spacing="2">EXP. 2021 → HOY · CÓRDOBA, ARGENTINA</text>
+
+  <!-- nombre -->
+  <text x="48" y="172" font-family="'Bricolage Grotesque','Hanken Grotesk','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="500" fill="#f5f5f4" letter-spacing="-2">Martina Tahir</text>
+
+  <!-- rol -->
+  <rect x="48" y="196" width="46" height="4" fill="#ff4d2e"/>
+  <text x="48" y="238" font-family="'Hanken Grotesk','Helvetica Neue',Arial,sans-serif" font-size="26" fill="#f5f5f4">Desarrolladora fullstack junior</text>
+  <text x="48" y="272" font-family="'Chivo Mono','JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#ff4d2e" letter-spacing="1">Java · Spring Boot · .NET · Angular</text>
+</svg>
